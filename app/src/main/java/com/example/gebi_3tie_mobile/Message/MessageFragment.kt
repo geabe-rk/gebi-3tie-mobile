@@ -1,4 +1,4 @@
-package com.example.gebi_3tie_mobile.message
+package com.example.gebi_3tie_mobile.Message
 
 import android.os.Bundle
 import android.view.LayoutInflater
